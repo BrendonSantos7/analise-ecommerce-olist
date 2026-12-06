@@ -37,7 +37,7 @@ usando dados de <strong>~100 mil pedidos realizados entre 2016 e 2018</strong>.
 <br>
 
 <p>
-O projeto foi construído do zero como portfólio prático, cobrindo todo o ciclo de dados:
+O projeto foi construído de forma autônoma, a partir da base pública da Olist, cobrindo todo o ciclo de dados:
 </p>
 
 <br>
@@ -479,9 +479,9 @@ python notebooks/03_carga_sql.py
 <br>
 
 <p>
-Profissional em transição de carreira para Análise de Dados, com experiência prévia em SQL Server, Excel e Power BI.
-Este projeto foi desenvolvido integralmente para demonstrar competências práticas no ciclo completo de dados —
-da ingestão até a visualização — usando dados reais de uma empresa brasileira.
+Analista de Dados e BI, com atuação em empresa de inspeção de contêineres e operação logística.
+Este projeto foi desenvolvido de forma autônoma sobre a base pública da Olist, sem tutorial guiado,
+para demonstrar o ciclo completo de dados, da ingestão à visualização.
 </p>
 
 <br>
